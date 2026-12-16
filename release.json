@@ -1,0 +1,5 @@
+{
+  "policy": "1",
+  "approval_channel": "refund-approvals",
+  "version": "1.0.0"
+}
